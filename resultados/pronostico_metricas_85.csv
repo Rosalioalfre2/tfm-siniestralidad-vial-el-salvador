@@ -1,0 +1,7 @@
+modelo,MAE,RMSE,MASE
+Ingenuo estacional,19.045,25.842,1.241
+Suavizado exponencial,15.351,21.064,0.999
+SARIMA,15.095,20.584,0.983
+Prophet,14.513,20.496,0.947
+LightGBM con retardos,16.571,21.797,1.081
+LSTM,18.666,24.418,1.213

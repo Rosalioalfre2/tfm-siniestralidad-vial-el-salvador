@@ -1,0 +1,1204 @@
+{
+ "seeds": [
+  42,
+  43,
+  44,
+  45,
+  46
+ ],
+ "consol": {
+  "mat_pct_2024_25_min": 45.6,
+  "mat_pct_2024_25_max": 55.0,
+  "mat_pct_2024_25": 51.340780757290574,
+  "mat_media_mes_2025": 893.0833333333334,
+  "mat_media_mes_2026_2": 294.1,
+  "les_media_mes_2025": 809.6666666666666,
+  "les_media_mes_2026_2": 1006.9,
+  "fall_media_mes_2025": 65.75,
+  "fall_media_mes_2026_2": 84.0,
+  "mat_pct_2026_1": 46.7,
+  "mat_pct_2026_2": 35.3,
+  "mat_pct_2026_11": 14.3,
+  "total_extraccion": 56775,
+  "fecha_max_extraccion": "2026-12-02"
+ },
+ "n_siniestros": 40935,
+ "n_fuera": 15840,
+ "tipo_dano": {
+  "PERSONALES": 18233,
+  "MATERIALES LEVES": 11887,
+  "MATERIALES CONSIDERABLES": 9116,
+  "FALLECIDO": 1673,
+  "SOBREAVERIGUAR": 26
+ },
+ "fecha_min": "2024-01-01",
+ "fecha_max": "2025-12-31",
+ "siniestros_por_anio": {
+  "2024": 19687,
+  "2025": 21248
+ },
+ "ausentes_top": {
+  "Marca_Vial": 81.4,
+  "Responsable_Porta_Licencia": 46.6,
+  "Responsable_Detenido": 38.7,
+  "Edad_Responsable": 37.8,
+  "Genero_Responsable": 35.2,
+  "Clase_Vehiculo_Responsable": 30.6,
+  "Anio_Vehiculo_Responsable": 30.5,
+  "Grados_Alcohol": 27.5
+ },
+ "personas_total": 86838,
+ "personas_resultado": {
+  "ILESO": 53319,
+  "LESIONADO": 24532,
+  "SIN DATO": 4893,
+  "FALLECIDO": 1828,
+  "NINGUNO": 1803,
+  "SOBRE AVERIGUAR": 463
+ },
+ "n_vars": 27,
+ "clases": {
+  "Materiales": 21003,
+  "Lesionados": 18233,
+  "Fallecido": 1673
+ },
+ "split": {
+  "n_train": 32727,
+  "n_test": 8182,
+  "fecha_corte": "2025-08-24",
+  "train_clases": {
+   "Materiales": 16840,
+   "Lesionados": 14530,
+   "Fallecido": 1357
+  },
+  "test_clases": {
+   "Materiales": 4163,
+   "Lesionados": 3703,
+   "Fallecido": 316
+  },
+  "train_mat_pct": 51.45598435542519,
+  "test_mat_pct": 50.879980444879,
+  "train_les_pct": 44.397592202157234,
+  "test_les_pct": 45.25788315815204,
+  "train_fall_pct": 4.146423442417576,
+  "test_fall_pct": 3.8621363969689564
+ },
+ "n_features_codificadas": 193,
+ "val_fallecidos": 229,
+ "test_fallecidos": 316,
+ "defecto": {
+  "mejor_f1": {
+   "Modelo": "LightGBM",
+   "Estrategia": "Pesos de clase",
+   "F1 macro": 0.5725,
+   "F1 macro (sd)": 0.0028,
+   "Exhaustividad fallecido": 0.3614
+  }
+ },
+ "hiperparametros": {
+  "Regresión logística": {
+   "C": 0.03
+  },
+  "Bosque aleatorio": {
+   "n_estimators": 300,
+   "min_samples_leaf": 10,
+   "max_features": 0.4,
+   "max_depth": 30
+  },
+  "XGBoost": {
+   "subsample": 0.8,
+   "reg_lambda": 1,
+   "n_estimators": 600,
+   "min_child_weight": 5,
+   "max_depth": 4,
+   "learning_rate": 0.03,
+   "colsample_bytree": 0.5
+  },
+  "LightGBM": {
+   "subsample": 0.6,
+   "reg_lambda": 10,
+   "num_leaves": 15,
+   "n_estimators": 600,
+   "min_child_samples": 20,
+   "learning_rate": 0.02,
+   "colsample_bytree": 0.8
+  },
+  "CatBoost": {
+   "learning_rate": 0.1,
+   "l2_leaf_reg": 1,
+   "iterations": 200,
+   "depth": 6
+  }
+ },
+ "vc": {
+  "Regresión logística": {
+   "n": 5,
+   "f1": 0.6271931284906738
+  },
+  "Bosque aleatorio": {
+   "n": 6,
+   "f1": 0.6172340050838111
+  },
+  "XGBoost": {
+   "n": 14,
+   "f1": 0.6276696017293418
+  },
+  "LightGBM": {
+   "n": 14,
+   "f1": 0.6328759641216529
+  },
+  "CatBoost": {
+   "n": 6,
+   "f1": 0.6216623376577936
+  }
+ },
+ "afinado": {
+  "Regresión logística": {
+   "F1 macro": 0.5269,
+   "F1 macro (sd)": 0.0,
+   "Exactitud balanceada": 0.6426,
+   "Exactitud balanceada (sd)": 0.0,
+   "Exhaustividad fallecido": 0.6804,
+   "Exhaustividad fallecido (sd)": 0.0,
+   "Precisión fallecido": 0.1475,
+   "Precisión fallecido (sd)": 0.0,
+   "F1 fallecido": 0.2424,
+   "F1 fallecido (sd)": 0.0,
+   "F2 fallecido": 0.3949,
+   "F2 fallecido (sd)": 0.0,
+   "F1 materiales": 0.7532,
+   "F1 materiales (sd)": 0.0,
+   "F1 lesionados": 0.585,
+   "F1 lesionados (sd)": 0.0,
+   "AP fallecido": 0.2232,
+   "AP fallecido (sd)": 0.0,
+   "F1 macro (defecto)": 0.5277
+  },
+  "Bosque aleatorio": {
+   "F1 macro": 0.552,
+   "F1 macro (sd)": 0.0011,
+   "Exactitud balanceada": 0.6272,
+   "Exactitud balanceada (sd)": 0.0018,
+   "Exhaustividad fallecido": 0.55,
+   "Exhaustividad fallecido (sd)": 0.0052,
+   "Precisión fallecido": 0.179,
+   "Precisión fallecido (sd)": 0.0023,
+   "F1 fallecido": 0.2701,
+   "F1 fallecido (sd)": 0.0033,
+   "F2 fallecido": 0.3889,
+   "F2 fallecido (sd)": 0.0043,
+   "F1 materiales": 0.7619,
+   "F1 materiales (sd)": 0.001,
+   "F1 lesionados": 0.624,
+   "F1 lesionados (sd)": 0.001,
+   "AP fallecido": 0.2482,
+   "AP fallecido (sd)": 0.003,
+   "F1 macro (defecto)": 0.5679
+  },
+  "XGBoost": {
+   "F1 macro": 0.5409,
+   "F1 macro (sd)": 0.0008,
+   "Exactitud balanceada": 0.6421,
+   "Exactitud balanceada (sd)": 0.0023,
+   "Exhaustividad fallecido": 0.6373,
+   "Exhaustividad fallecido (sd)": 0.0083,
+   "Precisión fallecido": 0.1618,
+   "Precisión fallecido (sd)": 0.0022,
+   "F1 fallecido": 0.2581,
+   "F1 fallecido (sd)": 0.0034,
+   "F2 fallecido": 0.4014,
+   "F2 fallecido (sd)": 0.0052,
+   "F1 materiales": 0.7583,
+   "F1 materiales (sd)": 0.0005,
+   "F1 lesionados": 0.6063,
+   "F1 lesionados (sd)": 0.0019,
+   "AP fallecido": 0.2534,
+   "AP fallecido (sd)": 0.0014,
+   "F1 macro (defecto)": 0.572
+  },
+  "LightGBM": {
+   "F1 macro": 0.5439,
+   "F1 macro (sd)": 0.0018,
+   "Exactitud balanceada": 0.6501,
+   "Exactitud balanceada (sd)": 0.0023,
+   "Exhaustividad fallecido": 0.6582,
+   "Exhaustividad fallecido (sd)": 0.0063,
+   "Precisión fallecido": 0.1597,
+   "Precisión fallecido (sd)": 0.0017,
+   "F1 fallecido": 0.257,
+   "F1 fallecido (sd)": 0.0025,
+   "F2 fallecido": 0.4052,
+   "F2 fallecido (sd)": 0.0036,
+   "F1 materiales": 0.7607,
+   "F1 materiales (sd)": 0.0008,
+   "F1 lesionados": 0.6139,
+   "F1 lesionados (sd)": 0.0029,
+   "AP fallecido": 0.2562,
+   "AP fallecido (sd)": 0.003,
+   "F1 macro (defecto)": 0.5725
+  },
+  "CatBoost": {
+   "F1 macro": 0.5436,
+   "F1 macro (sd)": 0.0014,
+   "Exactitud balanceada": 0.6436,
+   "Exactitud balanceada (sd)": 0.0021,
+   "Exhaustividad fallecido": 0.6342,
+   "Exhaustividad fallecido (sd)": 0.0079,
+   "Precisión fallecido": 0.1662,
+   "Precisión fallecido (sd)": 0.0021,
+   "F1 fallecido": 0.2634,
+   "F1 fallecido (sd)": 0.003,
+   "F2 fallecido": 0.4057,
+   "F2 fallecido (sd)": 0.0045,
+   "F1 materiales": 0.7641,
+   "F1 materiales (sd)": 0.0009,
+   "F1 lesionados": 0.6034,
+   "F1 lesionados (sd)": 0.0033,
+   "AP fallecido": 0.2506,
+   "AP fallecido (sd)": 0.0085,
+   "F1 macro (defecto)": 0.5508
+  }
+ },
+ "umbral": {
+  "Regresión logística, pesos (afinada)": {
+   "umbral": 0.5,
+   "umbral (sd)": 0.0,
+   "F2 validación": 0.4037,
+   "F2 validación (sd)": 0.0,
+   "F1 macro (umbral)": 0.5434,
+   "F1 macro (umbral) (sd)": 0.0,
+   "Exactitud balanceada (umbral)": 0.6385,
+   "Exactitud balanceada (umbral) (sd)": 0.0,
+   "Exhaustividad fallecido (umbral)": 0.6203,
+   "Exhaustividad fallecido (umbral) (sd)": 0.0,
+   "Precisión fallecido (umbral)": 0.1722,
+   "Precisión fallecido (umbral) (sd)": 0.0,
+   "F1 fallecido (umbral)": 0.2696,
+   "F1 fallecido (umbral) (sd)": 0.0,
+   "F2 fallecido (umbral)": 0.408,
+   "F2 fallecido (umbral) (sd)": 0.0,
+   "F1 materiales (umbral)": 0.7616,
+   "F1 materiales (umbral) (sd)": 0.0,
+   "F1 lesionados (umbral)": 0.599,
+   "F1 lesionados (umbral) (sd)": 0.0,
+   "AP fallecido (umbral)": 0.2232,
+   "AP fallecido (umbral) (sd)": 0.0,
+   "F1 macro (argmax)": 0.5269,
+   "F1 macro (argmax) (sd)": 0.0,
+   "Exactitud balanceada (argmax)": 0.6426,
+   "Exactitud balanceada (argmax) (sd)": 0.0,
+   "Exhaustividad fallecido (argmax)": 0.6804,
+   "Exhaustividad fallecido (argmax) (sd)": 0.0,
+   "Precisión fallecido (argmax)": 0.1475,
+   "Precisión fallecido (argmax) (sd)": 0.0,
+   "F1 fallecido (argmax)": 0.2424,
+   "F1 fallecido (argmax) (sd)": 0.0,
+   "F2 fallecido (argmax)": 0.3949,
+   "F2 fallecido (argmax) (sd)": 0.0,
+   "F1 materiales (argmax)": 0.7532,
+   "F1 materiales (argmax) (sd)": 0.0,
+   "F1 lesionados (argmax)": 0.585,
+   "F1 lesionados (argmax) (sd)": 0.0
+  },
+  "Bosque aleatorio, pesos (afinado)": {
+   "umbral": 0.452,
+   "umbral (sd)": 0.0268,
+   "F2 validación": 0.3947,
+   "F2 validación (sd)": 0.0031,
+   "F1 macro (umbral)": 0.5562,
+   "F1 macro (umbral) (sd)": 0.0065,
+   "Exactitud balanceada (umbral)": 0.6179,
+   "Exactitud balanceada (umbral) (sd)": 0.0048,
+   "Exhaustividad fallecido (umbral)": 0.5095,
+   "Exhaustividad fallecido (umbral) (sd)": 0.0343,
+   "Precisión fallecido (umbral)": 0.1975,
+   "Precisión fallecido (umbral) (sd)": 0.0112,
+   "F1 fallecido (umbral)": 0.2839,
+   "F1 fallecido (umbral) (sd)": 0.0065,
+   "F2 fallecido (umbral)": 0.386,
+   "F2 fallecido (umbral) (sd)": 0.008,
+   "F1 materiales (umbral)": 0.7652,
+   "F1 materiales (umbral) (sd)": 0.0014,
+   "F1 lesionados (umbral)": 0.6194,
+   "F1 lesionados (umbral) (sd)": 0.0119,
+   "AP fallecido (umbral)": 0.2482,
+   "AP fallecido (umbral) (sd)": 0.003,
+   "F1 macro (argmax)": 0.552,
+   "F1 macro (argmax) (sd)": 0.0011,
+   "Exactitud balanceada (argmax)": 0.6272,
+   "Exactitud balanceada (argmax) (sd)": 0.0018,
+   "Exhaustividad fallecido (argmax)": 0.55,
+   "Exhaustividad fallecido (argmax) (sd)": 0.0052,
+   "Precisión fallecido (argmax)": 0.179,
+   "Precisión fallecido (argmax) (sd)": 0.0023,
+   "F1 fallecido (argmax)": 0.2701,
+   "F1 fallecido (argmax) (sd)": 0.0033,
+   "F2 fallecido (argmax)": 0.3889,
+   "F2 fallecido (argmax) (sd)": 0.0043,
+   "F1 materiales (argmax)": 0.7619,
+   "F1 materiales (argmax) (sd)": 0.001,
+   "F1 lesionados (argmax)": 0.624,
+   "F1 lesionados (argmax) (sd)": 0.001
+  },
+  "XGBoost, pesos (afinado)": {
+   "umbral": 0.512,
+   "umbral (sd)": 0.0228,
+   "F2 validación": 0.4145,
+   "F2 validación (sd)": 0.0011,
+   "F1 macro (umbral)": 0.5603,
+   "F1 macro (umbral) (sd)": 0.0071,
+   "Exactitud balanceada (umbral)": 0.6336,
+   "Exactitud balanceada (umbral) (sd)": 0.001,
+   "Exhaustividad fallecido (umbral)": 0.5595,
+   "Exhaustividad fallecido (umbral) (sd)": 0.0178,
+   "Precisión fallecido (umbral)": 0.1983,
+   "Precisión fallecido (umbral) (sd)": 0.013,
+   "F1 fallecido (umbral)": 0.2924,
+   "F1 fallecido (umbral) (sd)": 0.0118,
+   "F2 fallecido (umbral)": 0.4094,
+   "F2 fallecido (umbral) (sd)": 0.0041,
+   "F1 materiales (umbral)": 0.7653,
+   "F1 materiales (umbral) (sd)": 0.0006,
+   "F1 lesionados (umbral)": 0.6233,
+   "F1 lesionados (umbral) (sd)": 0.0091,
+   "AP fallecido (umbral)": 0.2534,
+   "AP fallecido (umbral) (sd)": 0.0014,
+   "F1 macro (argmax)": 0.5409,
+   "F1 macro (argmax) (sd)": 0.0008,
+   "Exactitud balanceada (argmax)": 0.6421,
+   "Exactitud balanceada (argmax) (sd)": 0.0023,
+   "Exhaustividad fallecido (argmax)": 0.6373,
+   "Exhaustividad fallecido (argmax) (sd)": 0.0083,
+   "Precisión fallecido (argmax)": 0.1618,
+   "Precisión fallecido (argmax) (sd)": 0.0022,
+   "F1 fallecido (argmax)": 0.2581,
+   "F1 fallecido (argmax) (sd)": 0.0034,
+   "F2 fallecido (argmax)": 0.4014,
+   "F2 fallecido (argmax) (sd)": 0.0052,
+   "F1 materiales (argmax)": 0.7583,
+   "F1 materiales (argmax) (sd)": 0.0005,
+   "F1 lesionados (argmax)": 0.6063,
+   "F1 lesionados (argmax) (sd)": 0.0019
+  },
+  "LightGBM, pesos (afinado)": {
+   "umbral": 0.516,
+   "umbral (sd)": 0.0167,
+   "F2 validación": 0.4104,
+   "F2 validación (sd)": 0.006,
+   "F1 macro (umbral)": 0.5658,
+   "F1 macro (umbral) (sd)": 0.0047,
+   "Exactitud balanceada (umbral)": 0.6448,
+   "Exactitud balanceada (umbral) (sd)": 0.0014,
+   "Exhaustividad fallecido (umbral)": 0.5842,
+   "Exhaustividad fallecido (umbral) (sd)": 0.0151,
+   "Precisión fallecido (umbral)": 0.1967,
+   "Precisión fallecido (umbral) (sd)": 0.0081,
+   "F1 fallecido (umbral)": 0.2941,
+   "F1 fallecido (umbral) (sd)": 0.0072,
+   "F2 fallecido (umbral)": 0.4187,
+   "F2 fallecido (umbral) (sd)": 0.0028,
+   "F1 materiales (umbral)": 0.7675,
+   "F1 materiales (umbral) (sd)": 0.0003,
+   "F1 lesionados (umbral)": 0.6359,
+   "F1 lesionados (umbral) (sd)": 0.0071,
+   "AP fallecido (umbral)": 0.2562,
+   "AP fallecido (umbral) (sd)": 0.003,
+   "F1 macro (argmax)": 0.5439,
+   "F1 macro (argmax) (sd)": 0.0018,
+   "Exactitud balanceada (argmax)": 0.6501,
+   "Exactitud balanceada (argmax) (sd)": 0.0023,
+   "Exhaustividad fallecido (argmax)": 0.6582,
+   "Exhaustividad fallecido (argmax) (sd)": 0.0063,
+   "Precisión fallecido (argmax)": 0.1597,
+   "Precisión fallecido (argmax) (sd)": 0.0017,
+   "F1 fallecido (argmax)": 0.257,
+   "F1 fallecido (argmax) (sd)": 0.0025,
+   "F2 fallecido (argmax)": 0.4052,
+   "F2 fallecido (argmax) (sd)": 0.0036,
+   "F1 materiales (argmax)": 0.7607,
+   "F1 materiales (argmax) (sd)": 0.0008,
+   "F1 lesionados (argmax)": 0.6139,
+   "F1 lesionados (argmax) (sd)": 0.0029
+  },
+  "CatBoost, pesos (afinado)": {
+   "umbral": 0.472,
+   "umbral (sd)": 0.039,
+   "F2 validación": 0.4017,
+   "F2 validación (sd)": 0.0061,
+   "F1 macro (umbral)": 0.5533,
+   "F1 macro (umbral) (sd)": 0.0085,
+   "Exactitud balanceada (umbral)": 0.6361,
+   "Exactitud balanceada (umbral) (sd)": 0.0064,
+   "Exhaustividad fallecido (umbral)": 0.5835,
+   "Exhaustividad fallecido (umbral) (sd)": 0.0409,
+   "Precisión fallecido (umbral)": 0.1864,
+   "Precisión fallecido (umbral) (sd)": 0.014,
+   "F1 fallecido (umbral)": 0.2817,
+   "F1 fallecido (umbral) (sd)": 0.0106,
+   "F2 fallecido (umbral)": 0.4076,
+   "F2 fallecido (umbral) (sd)": 0.0079,
+   "F1 materiales (umbral)": 0.7687,
+   "F1 materiales (umbral) (sd)": 0.0017,
+   "F1 lesionados (umbral)": 0.6096,
+   "F1 lesionados (umbral) (sd)": 0.0134,
+   "AP fallecido (umbral)": 0.2506,
+   "AP fallecido (umbral) (sd)": 0.0085,
+   "F1 macro (argmax)": 0.5436,
+   "F1 macro (argmax) (sd)": 0.0014,
+   "Exactitud balanceada (argmax)": 0.6436,
+   "Exactitud balanceada (argmax) (sd)": 0.0021,
+   "Exhaustividad fallecido (argmax)": 0.6342,
+   "Exhaustividad fallecido (argmax) (sd)": 0.0079,
+   "Precisión fallecido (argmax)": 0.1662,
+   "Precisión fallecido (argmax) (sd)": 0.0021,
+   "F1 fallecido (argmax)": 0.2634,
+   "F1 fallecido (argmax) (sd)": 0.003,
+   "F2 fallecido (argmax)": 0.4057,
+   "F2 fallecido (argmax) (sd)": 0.0045,
+   "F1 materiales (argmax)": 0.7641,
+   "F1 materiales (argmax) (sd)": 0.0009,
+   "F1 lesionados (argmax)": 0.6034,
+   "F1 lesionados (argmax) (sd)": 0.0033
+  },
+  "XGBoost, sin tratamiento": {
+   "umbral": 0.068,
+   "umbral (sd)": 0.013,
+   "F2 validación": 0.3953,
+   "F2 validación (sd)": 0.0061,
+   "F1 macro (umbral)": 0.5441,
+   "F1 macro (umbral) (sd)": 0.0146,
+   "Exactitud balanceada (umbral)": 0.6406,
+   "Exactitud balanceada (umbral) (sd)": 0.0033,
+   "Exhaustividad fallecido (umbral)": 0.6222,
+   "Exhaustividad fallecido (umbral) (sd)": 0.0466,
+   "Precisión fallecido (umbral)": 0.1707,
+   "Precisión fallecido (umbral) (sd)": 0.0183,
+   "F1 fallecido (umbral)": 0.2667,
+   "F1 fallecido (umbral) (sd)": 0.0189,
+   "F2 fallecido (umbral)": 0.4043,
+   "F2 fallecido (umbral) (sd)": 0.0081,
+   "F1 materiales (umbral)": 0.7688,
+   "F1 materiales (umbral) (sd)": 0.0037,
+   "F1 lesionados (umbral)": 0.5969,
+   "F1 lesionados (umbral) (sd)": 0.0213,
+   "AP fallecido (umbral)": 0.2467,
+   "AP fallecido (umbral) (sd)": 0.0079,
+   "F1 macro (argmax)": 0.5377,
+   "F1 macro (argmax) (sd)": 0.0061,
+   "Exactitud balanceada (argmax)": 0.5278,
+   "Exactitud balanceada (argmax) (sd)": 0.0036,
+   "Exhaustividad fallecido (argmax)": 0.0778,
+   "Exhaustividad fallecido (argmax) (sd)": 0.0115,
+   "Precisión fallecido (argmax)": 0.4291,
+   "Precisión fallecido (argmax) (sd)": 0.0502,
+   "F1 fallecido (argmax)": 0.1318,
+   "F1 fallecido (argmax) (sd)": 0.0188,
+   "F2 fallecido (argmax)": 0.0931,
+   "F2 fallecido (argmax) (sd)": 0.0137,
+   "F1 materiales (argmax)": 0.7782,
+   "F1 materiales (argmax) (sd)": 0.0005,
+   "F1 lesionados (argmax)": 0.7033,
+   "F1 lesionados (argmax) (sd)": 0.0009
+  },
+  "LightGBM, sin tratamiento": {
+   "umbral": 0.052,
+   "umbral (sd)": 0.0084,
+   "F2 validación": 0.396,
+   "F2 validación (sd)": 0.0057,
+   "F1 macro (umbral)": 0.5349,
+   "F1 macro (umbral) (sd)": 0.0092,
+   "Exactitud balanceada (umbral)": 0.6433,
+   "Exactitud balanceada (umbral) (sd)": 0.0055,
+   "Exhaustividad fallecido (umbral)": 0.657,
+   "Exhaustividad fallecido (umbral) (sd)": 0.0461,
+   "Precisión fallecido (umbral)": 0.1593,
+   "Precisión fallecido (umbral) (sd)": 0.0094,
+   "F1 fallecido (umbral)": 0.2558,
+   "F1 fallecido (umbral) (sd)": 0.009,
+   "F2 fallecido (umbral)": 0.4029,
+   "F2 fallecido (umbral) (sd)": 0.0026,
+   "F1 materiales (umbral)": 0.765,
+   "F1 materiales (umbral) (sd)": 0.0022,
+   "F1 lesionados (umbral)": 0.584,
+   "F1 lesionados (umbral) (sd)": 0.0169,
+   "AP fallecido (umbral)": 0.2421,
+   "AP fallecido (umbral) (sd)": 0.0087,
+   "F1 macro (argmax)": 0.5328,
+   "F1 macro (argmax) (sd)": 0.0038,
+   "Exactitud balanceada (argmax)": 0.5242,
+   "Exactitud balanceada (argmax) (sd)": 0.0023,
+   "Exhaustividad fallecido (argmax)": 0.0696,
+   "Exhaustividad fallecido (argmax) (sd)": 0.0067,
+   "Precisión fallecido (argmax)": 0.4383,
+   "Precisión fallecido (argmax) (sd)": 0.0396,
+   "F1 fallecido (argmax)": 0.1201,
+   "F1 fallecido (argmax) (sd)": 0.0114,
+   "F2 fallecido (argmax)": 0.0837,
+   "F2 fallecido (argmax) (sd)": 0.008,
+   "F1 materiales (argmax)": 0.7762,
+   "F1 materiales (argmax) (sd)": 0.0019,
+   "F1 lesionados (argmax)": 0.7021,
+   "F1 lesionados (argmax) (sd)": 0.002
+  }
+ },
+ "final": "XGBoost, pesos (afinado)",
+ "cm_final": [
+  [
+   3255,
+   783,
+   125
+  ],
+  [
+   1038,
+   2099,
+   566
+  ],
+  [
+   45,
+   97,
+   174
+  ]
+ ],
+ "umbral_final_semilla42": 0.5200000000000001,
+ "metricas_final_semilla42": {
+  "F1 macro": 0.5629042702943675,
+  "Exactitud balanceada": 0.633119557349787,
+  "Exhaustividad fallecido": 0.5506329113924051,
+  "Precisión fallecido": 0.20115606936416186,
+  "F1 fallecido": 0.29466553767993225,
+  "F2 fallecido": 0.40864255519023013,
+  "F1 materiales": 0.7657922597341489,
+  "F1 lesionados": 0.6282550134690212,
+  "AP fallecido": 0.25220416065482115
+ },
+ "pruebas_clf": [
+  {
+   "A": "Final (umbral)",
+   "B": "LightGBM afinado, argmax",
+   "ΔF1 macro": 0.01738,
+   "IC95 ΔF1": "[+0.009; +0.025]",
+   "ΔExhaustividad fallecido": -0.11392,
+   "IC95 ΔExh.": "[-0.152; -0.080]",
+   "p McNemar (todas)": 0.0,
+   "p McNemar (fallecidos)": 0.0,
+   "mortales: solo A / solo B": "1 / 37",
+   "p Holm (todas)": 0.0,
+   "p Holm (fallecidos)": 0.0
+  },
+  {
+   "A": "Final (umbral)",
+   "B": "CatBoost afinado, argmax",
+   "ΔF1 macro": 0.02024,
+   "IC95 ΔF1": "[+0.013; +0.028]",
+   "ΔExhaustividad fallecido": -0.08861,
+   "IC95 ΔExh.": "[-0.125; -0.054]",
+   "p McNemar (todas)": 0.0,
+   "p McNemar (fallecidos)": 0.0,
+   "mortales: solo A / solo B": "3 / 31",
+   "p Holm (todas)": 0.0,
+   "p Holm (fallecidos)": 0.0
+  },
+  {
+   "A": "Final (umbral)",
+   "B": "XGBoost afinado, argmax",
+   "ΔF1 macro": 0.02067,
+   "IC95 ΔF1": "[+0.014; +0.027]",
+   "ΔExhaustividad fallecido": -0.09177,
+   "IC95 ΔExh.": "[-0.126; -0.062]",
+   "p McNemar (todas)": 0.0,
+   "p McNemar (fallecidos)": 0.0,
+   "mortales: solo A / solo B": "0 / 29",
+   "p Holm (todas)": 0.0,
+   "p Holm (fallecidos)": 0.0
+  },
+  {
+   "A": "Final (umbral)",
+   "B": "LightGBM, pesos (Entrega 2)",
+   "ΔF1 macro": -0.00627,
+   "IC95 ΔF1": "[-0.018; +0.006]",
+   "ΔExhaustividad fallecido": 0.18671,
+   "IC95 ΔExh.": "[+0.138; +0.239]",
+   "p McNemar (todas)": 0.0,
+   "p McNemar (fallecidos)": 0.0,
+   "mortales: solo A / solo B": "71 / 12",
+   "p Holm (todas)": 0.0,
+   "p Holm (fallecidos)": 0.0
+  },
+  {
+   "A": "Final (umbral)",
+   "B": "Regresión logística (referencia)",
+   "ΔF1 macro": 0.04567,
+   "IC95 ΔF1": "[+0.028; +0.063]",
+   "ΔExhaustividad fallecido": 0.50316,
+   "IC95 ΔExh.": "[+0.447; +0.560]",
+   "p McNemar (todas)": 0.0,
+   "p McNemar (fallecidos)": 0.0,
+   "mortales: solo A / solo B": "159 / 0",
+   "p Holm (todas)": 0.0,
+   "p Holm (fallecidos)": 0.0
+  },
+  {
+   "A": "LightGBM afinado, argmax",
+   "B": "CatBoost afinado, argmax",
+   "ΔF1 macro": 0.00286,
+   "IC95 ΔF1": "[-0.004; +0.010]",
+   "ΔExhaustividad fallecido": 0.02532,
+   "IC95 ΔExh.": "[-0.007; +0.061]",
+   "p McNemar (todas)": 0.93583,
+   "p McNemar (fallecidos)": 0.21533,
+   "mortales: solo A / solo B": "20 / 12",
+   "p Holm (todas)": 0.93583,
+   "p Holm (fallecidos)": 0.23694
+  },
+  {
+   "A": "LightGBM afinado, argmax",
+   "B": "XGBoost afinado, argmax",
+   "ΔF1 macro": 0.00329,
+   "IC95 ΔF1": "[-0.002; +0.008]",
+   "ΔExhaustividad fallecido": 0.02215,
+   "IC95 ΔExh.": "[-0.003; +0.046]",
+   "p McNemar (todas)": 0.34925,
+   "p McNemar (fallecidos)": 0.11847,
+   "mortales: solo A / solo B": "11 / 4",
+   "p Holm (todas)": 0.69851,
+   "p Holm (fallecidos)": 0.23694
+  },
+  {
+   "A": "LightGBM afinado, argmax",
+   "B": "LightGBM, pesos (Entrega 2)",
+   "ΔF1 macro": -0.02365,
+   "IC95 ΔF1": "[-0.037; -0.011]",
+   "ΔExhaustividad fallecido": 0.30063,
+   "IC95 ΔExh.": "[+0.251; +0.353]",
+   "p McNemar (todas)": 0.0,
+   "p McNemar (fallecidos)": 0.0,
+   "mortales: solo A / solo B": "96 / 1",
+   "p Holm (todas)": 0.0,
+   "p Holm (fallecidos)": 0.0
+  },
+  {
+   "A": "CatBoost afinado, argmax",
+   "B": "Regresión logística (referencia)",
+   "ΔF1 macro": 0.02543,
+   "IC95 ΔF1": "[+0.008; +0.041]",
+   "ΔExhaustividad fallecido": 0.59177,
+   "IC95 ΔExh.": "[+0.538; +0.647]",
+   "p McNemar (todas)": 0.0,
+   "p McNemar (fallecidos)": 0.0,
+   "mortales: solo A / solo B": "187 / 0",
+   "p Holm (todas)": 0.0,
+   "p Holm (fallecidos)": 0.0
+  }
+ ],
+ "smote": {
+  "ap": {
+   "Bosque aleatorio": {
+    "Sin tratamiento": 0.262,
+    "Pesos de clase": 0.2482,
+    "SMOTE": 0.2523
+   },
+   "CatBoost": {
+    "Sin tratamiento": 0.2663,
+    "Pesos de clase": 0.2536,
+    "SMOTE": 0.2594
+   },
+   "LightGBM": {
+    "Sin tratamiento": 0.2421,
+    "Pesos de clase": 0.2375,
+    "SMOTE": 0.2411
+   },
+   "Perceptrón multicapa": {
+    "Sin tratamiento": 0.2309,
+    "Pesos de clase": NaN,
+    "SMOTE": 0.1203
+   },
+   "Regresión logística": {
+    "Sin tratamiento": 0.2344,
+    "Pesos de clase": 0.2199,
+    "SMOTE": 0.2226
+   },
+   "XGBoost": {
+    "Sin tratamiento": 0.2467,
+    "Pesos de clase": 0.2367,
+    "SMOTE": 0.248
+   }
+  },
+  "variantes": {
+   "Sin tratamiento": {
+    "F1 macro": 0.5328,
+    "F1 macro (sd)": 0.0034,
+    "Exhaustividad fallecido": 0.0734,
+    "Exhaustividad fallecido (sd)": 0.0052,
+    "Precisión fallecido": 0.455,
+    "Precisión fallecido (sd)": 0.0315,
+    "AP fallecido": 0.2404,
+    "AP fallecido (sd)": 0.0055
+   },
+   "Pesos de clase": {
+    "F1 macro": 0.5748,
+    "F1 macro (sd)": 0.003,
+    "Exhaustividad fallecido": 0.3285,
+    "Exhaustividad fallecido (sd)": 0.0072,
+    "Precisión fallecido": 0.2396,
+    "Precisión fallecido (sd)": 0.0066,
+    "AP fallecido": 0.237,
+    "AP fallecido (sd)": 0.0044
+   },
+   "Réplica (sobremuestreo aleatorio)": {
+    "F1 macro": 0.5749,
+    "F1 macro (sd)": 0.0042,
+    "Exhaustividad fallecido": 0.3177,
+    "Exhaustividad fallecido (sd)": 0.0171,
+    "Precisión fallecido": 0.2449,
+    "Precisión fallecido (sd)": 0.0091,
+    "AP fallecido": 0.2371,
+    "AP fallecido (sd)": 0.0063
+   },
+   "SMOTE-NC": {
+    "F1 macro": 0.56,
+    "F1 macro (sd)": 0.0039,
+    "Exhaustividad fallecido": 0.1772,
+    "Exhaustividad fallecido (sd)": 0.0095,
+    "Precisión fallecido": 0.2943,
+    "Precisión fallecido (sd)": 0.0144,
+    "AP fallecido": 0.2062,
+    "AP fallecido (sd)": 0.0045
+   }
+  },
+  "lgbm_sin_trat_umbral": {
+   "F1 macro (umbral)": 0.5349,
+   "F2 fallecido (umbral)": 0.4029,
+   "Exhaustividad fallecido (umbral)": 0.657,
+   "F2 fallecido (argmax)": 0.0837
+  }
+ },
+ "sens": {
+  "n": 56733,
+  "fecha_corte": "2026-03-18",
+  "train_mat_pct": 50.006609967831494,
+  "test_mat_pct": 18.99180400105755,
+  "train_les_pct": 45.83131362094038,
+  "test_les_pct": 74.75984841808408,
+  "f1_macro": 0.5565437494645675,
+  "rec_fall": 0.3695345557122708,
+  "prec_fall": 0.2725623546826967,
+  "f1_materiales": 0.5539476690128499,
+  "f1_macro_consol": 0.5725,
+  "f1_materiales_consol": 0.7676
+ },
+ "shap": {
+  "modelo": "XGBoost, pesos (afinado)",
+  "top": {
+   "Naturaleza_Accidente_COLISION": 0.23006795346736908,
+   "Naturaleza_Accidente_ATROPELLO": 0.17072202265262604,
+   "hora": 0.16267281770706177,
+   "Causa_Accidente_VELOCIDAD EXCESIVA": 0.16074378788471222,
+   "Tipo_Luminosidad_PLENO DIA": 0.1363847404718399,
+   "Clase_Vehiculo_Responsable_AUTOMOVIL": 0.13139912486076355,
+   "Causa_Accidente_NO GUARDAR DISTANCIA DE SEGURIDAD": 0.1290711909532547,
+   "Marca_Vial_SIN DATO": 0.10757756233215332,
+   "edad_resp": 0.07139898836612701,
+   "Responsable_Porta_Licencia_SIN DATO": 0.06401851028203964
+  }
+ },
+ "serie_acc": {
+  "total": 21203,
+  "meses_distintos": 8,
+  "dif_abs_max": 2
+ },
+ "serie": {
+  "meses": 216,
+  "total": 21204,
+  "media": 98.16666666666667,
+  "min": 35,
+  "max": 160,
+  "min_fecha": "2020-04-01",
+  "max_fecha": "2019-12-01",
+  "mes_2020_04": 35
+ },
+ "pron": {
+  "n_origenes": 15,
+  "n_origenes_todos": 85,
+  "mejor": "Prophet",
+  "metricas": {
+   "Ingenuo estacional": {
+    "MAE": 18.917,
+    "RMSE": 25.607,
+    "MASE": 1.233
+   },
+   "Suavizado exponencial": {
+    "MAE": 15.128,
+    "RMSE": 20.894,
+    "MASE": 0.985
+   },
+   "SARIMA": {
+    "MAE": 14.827,
+    "RMSE": 20.398,
+    "MASE": 0.967
+   },
+   "Prophet": {
+    "MAE": 14.244,
+    "RMSE": 20.169,
+    "MASE": 0.929
+   },
+   "LightGBM con retardos": {
+    "MAE": 17.436,
+    "RMSE": 22.44,
+    "MASE": 1.137
+   },
+   "LSTM": {
+    "MAE": 19.489,
+    "RMSE": 25.148,
+    "MASE": 1.264
+   }
+  },
+  "metricas_todos": {
+   "Ingenuo estacional": {
+    "MAE": 19.045,
+    "RMSE": 25.842,
+    "MASE": 1.241
+   },
+   "Suavizado exponencial": {
+    "MAE": 15.351,
+    "RMSE": 21.064,
+    "MASE": 0.999
+   },
+   "SARIMA": {
+    "MAE": 15.095,
+    "RMSE": 20.584,
+    "MASE": 0.983
+   },
+   "Prophet": {
+    "MAE": 14.513,
+    "RMSE": 20.496,
+    "MASE": 0.947
+   },
+   "LightGBM con retardos": {
+    "MAE": 16.571,
+    "RMSE": 21.797,
+    "MASE": 1.081
+   },
+   "LSTM": {
+    "MAE": 18.666,
+    "RMSE": 24.418,
+    "MASE": 1.213
+   }
+  },
+  "mase_h": {
+   "Ingenuo estacional": [
+    1.0815364238810323,
+    1.2683248417590849,
+    1.0019535540644893,
+    1.524375697476579,
+    1.6535906415398693,
+    1.0019712297675205,
+    1.114638869864137,
+    1.1366361844444204,
+    0.9084388062064821,
+    1.4392702243033175,
+    1.7272603003122844,
+    0.9370116505549645
+   ],
+   "Suavizado exponencial": [
+    0.7434932357076911,
+    0.8543778743853565,
+    0.831715401047809,
+    0.8475530242094447,
+    1.3961095668876526,
+    1.0342151616122668,
+    1.1334897098921897,
+    0.8525776583375222,
+    0.845583964385312,
+    1.0134923775096418,
+    1.4117501421619003,
+    0.8551956772669517
+   ],
+   "SARIMA": [
+    0.8139071856834347,
+    0.8255524115737312,
+    0.8036219917871055,
+    0.8084787915792416,
+    1.3482563174915076,
+    0.9778601459758337,
+    1.1712925297863799,
+    0.8181893033767804,
+    0.7773915324125854,
+    0.9714022135837119,
+    1.4237638148610754,
+    0.860435498821728
+   ],
+   "Prophet": [
+    0.9681564190833842,
+    0.7709696010929213,
+    0.734147599739067,
+    0.8943709694761132,
+    1.2551659664975179,
+    0.8317411038414896,
+    0.9985314687576073,
+    0.7180952390265821,
+    0.7130386170626479,
+    1.030985774340112,
+    1.3239905415405469,
+    0.9107727045783771
+   ],
+   "LightGBM con retardos": [
+    0.9667173028281199,
+    0.9836336278279643,
+    1.1704495252787817,
+    0.947081689136589,
+    1.6214523731532133,
+    1.1180394097981243,
+    1.19977403695461,
+    1.03195131866117,
+    0.9270676332609653,
+    1.0256411113661248,
+    1.5657041885659444,
+    1.0910958782340172
+   ],
+   "LSTM": [
+    1.4350438444606033,
+    1.0387571823941306,
+    0.8436564581551683,
+    1.1257969264161334,
+    1.845141547645002,
+    1.3958003518061415,
+    1.2123146006955154,
+    0.9370433710459535,
+    0.9026194762904203,
+    1.4250607445278152,
+    1.8586164102030636,
+    1.1446250349060063
+   ]
+  }
+ },
+ "dm": [
+  {
+   "Modelo A": "Prophet",
+   "Modelo B": "SARIMA",
+   "Diferencia media de MAE (A-B)": -0.58234,
+   "Estadístico DM": -0.59203,
+   "p DM": 0.55542,
+   "p Wilcoxon": 0.99126,
+   "p Holm": 1.0
+  },
+  {
+   "Modelo A": "Prophet",
+   "Modelo B": "Suavizado exponencial",
+   "Diferencia media de MAE (A-B)": -0.83787,
+   "Estadístico DM": -0.71209,
+   "p DM": 0.47838,
+   "p Wilcoxon": 0.74409,
+   "p Holm": 1.0
+  },
+  {
+   "Modelo A": "SARIMA",
+   "Modelo B": "Suavizado exponencial",
+   "Diferencia media de MAE (A-B)": -0.25553,
+   "Estadístico DM": -0.584,
+   "p DM": 0.56078,
+   "p Wilcoxon": 0.51242,
+   "p Holm": 1.0
+  },
+  {
+   "Modelo A": "Prophet",
+   "Modelo B": "Ingenuo estacional",
+   "Diferencia media de MAE (A-B)": -4.53243,
+   "Estadístico DM": -2.27226,
+   "p DM": 0.02563,
+   "p Wilcoxon": 0.0,
+   "p Holm": 0.15375
+  },
+  {
+   "Modelo A": "SARIMA",
+   "Modelo B": "Ingenuo estacional",
+   "Diferencia media de MAE (A-B)": -3.95009,
+   "Estadístico DM": -3.16013,
+   "p DM": 0.00219,
+   "p Wilcoxon": 0.0,
+   "p Holm": 0.01754
+  },
+  {
+   "Modelo A": "Suavizado exponencial",
+   "Modelo B": "Ingenuo estacional",
+   "Diferencia media de MAE (A-B)": -3.69457,
+   "Estadístico DM": -3.05191,
+   "p DM": 0.00304,
+   "p Wilcoxon": 0.0,
+   "p Holm": 0.02131
+  },
+  {
+   "Modelo A": "LSTM",
+   "Modelo B": "Prophet",
+   "Diferencia media de MAE (A-B)": 4.15343,
+   "Estadístico DM": 4.9324,
+   "p DM": 0.0,
+   "p Wilcoxon": 0.0,
+   "p Holm": 4e-05
+  },
+  {
+   "Modelo A": "LSTM",
+   "Modelo B": "Ingenuo estacional",
+   "Diferencia media de MAE (A-B)": -0.37901,
+   "Estadístico DM": -0.24076,
+   "p DM": 0.81033,
+   "p Wilcoxon": 0.34057,
+   "p Holm": 1.0
+  },
+  {
+   "Modelo A": "LightGBM con retardos",
+   "Modelo B": "Prophet",
+   "Diferencia media de MAE (A-B)": 2.05792,
+   "Estadístico DM": 1.68278,
+   "p DM": 0.09613,
+   "p Wilcoxon": 9e-05,
+   "p Holm": 0.48066
+  }
+ ],
+ "picos": {
+  "mase_mes": {
+   "1": 0.965,
+   "2": 0.821,
+   "3": 1.15,
+   "4": 1.131,
+   "5": 1.631,
+   "6": 0.985,
+   "7": 1.14,
+   "8": 0.794,
+   "9": 0.443,
+   "10": 0.73,
+   "11": 1.104,
+   "12": 0.818
+  },
+  "mase_mes_modelo": {
+   "1": {
+    "Prophet": 0.878,
+    "SARIMA": 1.018,
+    "Suavizado exponencial": 1.0
+   },
+   "2": {
+    "Prophet": 0.655,
+    "SARIMA": 0.89,
+    "Suavizado exponencial": 0.92
+   },
+   "3": {
+    "Prophet": 1.099,
+    "SARIMA": 1.167,
+    "Suavizado exponencial": 1.186
+   },
+   "4": {
+    "Prophet": 1.174,
+    "SARIMA": 1.102,
+    "Suavizado exponencial": 1.117
+   },
+   "5": {
+    "Prophet": 1.474,
+    "SARIMA": 1.713,
+    "Suavizado exponencial": 1.707
+   },
+   "6": {
+    "Prophet": 0.971,
+    "SARIMA": 0.956,
+    "Suavizado exponencial": 1.029
+   },
+   "7": {
+    "Prophet": 1.16,
+    "SARIMA": 1.156,
+    "Suavizado exponencial": 1.106
+   },
+   "8": {
+    "Prophet": 0.805,
+    "SARIMA": 0.781,
+    "Suavizado exponencial": 0.795
+   },
+   "9": {
+    "Prophet": 0.377,
+    "SARIMA": 0.433,
+    "Suavizado exponencial": 0.517
+   },
+   "10": {
+    "Prophet": 0.781,
+    "SARIMA": 0.687,
+    "Suavizado exponencial": 0.722
+   },
+   "11": {
+    "Prophet": 1.2,
+    "SARIMA": 1.043,
+    "Suavizado exponencial": 1.069
+   },
+   "12": {
+    "Prophet": 0.787,
+    "SARIMA": 0.849,
+    "Suavizado exponencial": 0.818
+   }
+  },
+  "mes_max": 5,
+  "por_anio_5_11": {
+   "2018": {
+    "5": 0.16,
+    "11": 0.53
+   },
+   "2019": {
+    "5": 1.28,
+    "11": 1.17
+   },
+   "2020": {
+    "5": 4.69,
+    "11": 0.9
+   },
+   "2021": {
+    "5": 1.92,
+    "11": 0.56
+   },
+   "2022": {
+    "5": 0.84,
+    "11": 0.51
+   },
+   "2023": {
+    "5": 0.42,
+    "11": 2.63
+   },
+   "2024": {
+    "5": 2.11,
+    "11": 1.36
+   },
+   "2025": {
+    "5": 0.33,
+    "11": 1.22
+   }
+  },
+  "std_mes": {
+   "1": 14.5,
+   "2": 17.7,
+   "3": 16.8,
+   "4": 20.4,
+   "5": 24.5,
+   "6": 19.5,
+   "7": 17.5,
+   "8": 14.4,
+   "9": 13.6,
+   "10": 13.5,
+   "11": 18.0,
+   "12": 19.8
+  },
+  "media_mes": {
+   "1": 103.2,
+   "2": 98.9,
+   "3": 100.6,
+   "4": 89.7,
+   "5": 92.2,
+   "6": 84.2,
+   "7": 93.2,
+   "8": 92.2,
+   "9": 91.8,
+   "10": 92.2,
+   "11": 107.3,
+   "12": 132.6
+  },
+  "cruce": {
+   "6-5": 1.1124380364748951,
+   "6-11": 1.707181956307386,
+   "12-5": 1.5263241248823907,
+   "12-11": 1.1059060998332388
+  }
+ }
+}

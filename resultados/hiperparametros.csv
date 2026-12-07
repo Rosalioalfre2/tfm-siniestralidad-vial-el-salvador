@@ -1,0 +1,6 @@
+Modelo,Configuraciones,F1 macro (VC temporal),Mejores hiperparámetros,Segundos
+Regresión logística,5,0.6271931284906738,"{""C"": 0.03}",7.959930181503296
+Bosque aleatorio,6,0.6172340050838111,"{""n_estimators"": 300, ""min_samples_leaf"": 10, ""max_features"": 0.4, ""max_depth"": 30}",121.02735114097595
+XGBoost,14,0.6276696017293418,"{""subsample"": 0.8, ""reg_lambda"": 1, ""n_estimators"": 600, ""min_child_weight"": 5, ""max_depth"": 4, ""learning_rate"": 0.03, ""colsample_bytree"": 0.5}",42.204771757125854
+LightGBM,14,0.6328759641216529,"{""subsample"": 0.6, ""reg_lambda"": 10, ""num_leaves"": 15, ""n_estimators"": 600, ""min_child_samples"": 20, ""learning_rate"": 0.02, ""colsample_bytree"": 0.8}",84.26149320602417
+CatBoost,6,0.6216623376577936,"{""learning_rate"": 0.1, ""l2_leaf_reg"": 1, ""iterations"": 200, ""depth"": 6}",49.45310068130493

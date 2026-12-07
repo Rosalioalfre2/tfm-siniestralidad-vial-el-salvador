@@ -1,0 +1,10 @@
+Modelo A,Modelo B,Diferencia media de MAE (A-B),Estadístico DM,p DM,p Wilcoxon,p Holm
+Prophet,SARIMA,-0.5823,-0.592,0.5554,0.9913,1.0
+Prophet,Suavizado exponencial,-0.8379,-0.7121,0.4784,0.7441,1.0
+SARIMA,Suavizado exponencial,-0.2555,-0.584,0.5608,0.5124,1.0
+Prophet,Ingenuo estacional,-4.5324,-2.2723,0.0256,0.0,0.1538
+SARIMA,Ingenuo estacional,-3.9501,-3.1601,0.0022,0.0,0.0175
+Suavizado exponencial,Ingenuo estacional,-3.6946,-3.0519,0.003,0.0,0.0213
+LSTM,Prophet,4.1534,4.9324,0.0,0.0,0.0
+LSTM,Ingenuo estacional,-0.379,-0.2408,0.8103,0.3406,1.0
+LightGBM con retardos,Prophet,2.0579,1.6828,0.0961,0.0001,0.4807
